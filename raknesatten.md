@@ -1,8 +1,9 @@
 # Finns hittills
 
-Addition
+* Addition
 
 # Finns inte än
 
 * Subtraktion
 * Division
+* Division - procenträkning
