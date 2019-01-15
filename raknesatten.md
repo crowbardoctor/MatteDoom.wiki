@@ -4,5 +4,5 @@ Addition
 
 # Finns inte än
 
-Subtraktion
-Division
+* Subtraktion
+* Division
